@@ -1,7 +1,7 @@
 #lang racket/base
 (require (submod "stack-checkpoint.rkt" with-stack-checkpoint)
          "eval-helpers-and-pref-init.rkt"
-         (submod "insulated-read-language.rkt" mcli)
+         (submod drracket/insulated-read-language mcli)
          racket/gui/base
          racket/pretty)
 

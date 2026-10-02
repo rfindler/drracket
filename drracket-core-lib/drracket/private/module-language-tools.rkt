@@ -17,7 +17,7 @@
          framework/private/logging-timer
          drracket/private/drsig
          "local-member-names.rkt"
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          "eval-helpers-and-pref-init.rkt"
          string-constants)
 (module+ test (require rackunit))

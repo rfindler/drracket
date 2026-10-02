@@ -35,7 +35,7 @@ TODO
          "local-member-names.rkt"
          "stack-checkpoint.rkt"
          "parse-logger-args.rkt"
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          "run-module-language-program.rkt"
          "pict-snip.rkt"
          

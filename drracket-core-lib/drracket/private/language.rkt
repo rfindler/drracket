@@ -30,7 +30,7 @@
          "rep.rkt"
          "local-member-names.rkt"
          "compiled-dir.rkt"
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          (prefix-in pict-snip: "pict-snip.rkt"))
   
   (import [prefix drracket:debug: drracket:debug^]

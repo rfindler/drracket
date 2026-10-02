@@ -15,7 +15,6 @@ Will not work with the definitions text surrogate interposition that
 |#
 
 (require framework/preferences
-         racket/gui/base
          racket/class
          racket/contract
          racket/runtime-path

@@ -6,7 +6,7 @@
          racket/contract
          racket/draw
          racket/port
-         (submod "insulated-read-language.rkt" skip-past-comments)
+         (submod drracket/insulated-read-language skip-past-comments)
          syntax/modread)
 (provide reset-irl!/inside
          call-read-language/inside

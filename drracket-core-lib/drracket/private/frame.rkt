@@ -317,7 +317,7 @@
          browser/external
          (submod "." install-pkg)
          "local-member-names.rkt"
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          drracket/get-module-path)
 (provide frame@)
 (define-unit frame@  

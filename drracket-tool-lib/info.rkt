@@ -8,7 +8,10 @@
                ["string-constants-lib" #:version "1.43"]
                "scribble-lib"
                "racket-index"
-               "gui-lib"))
+               "gui-lib"
+               "draw-lib"
+               "option-contract-lib"
+               "syntax-color-lib"))
 (define build-deps '("at-exp-lib"
                      "rackunit-lib"))
 

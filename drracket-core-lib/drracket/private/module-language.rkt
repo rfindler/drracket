@@ -27,7 +27,7 @@
          "eval-helpers-and-pref-init.rkt"
          "local-member-names.rkt"
          (prefix-in lmn: "local-member-names.rkt")
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          (prefix-in rmlp: "run-module-language-program.rkt")
          drracket/private/rectangle-intersect
          pkg/lib

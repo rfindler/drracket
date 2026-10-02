@@ -23,7 +23,7 @@
          
          drracket/private/drsig
          drracket/private/standalone-module-browser
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          "insert-large-letters.rkt"
          "get-defs.rkt"
          "local-member-names.rkt"

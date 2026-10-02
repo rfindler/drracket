@@ -11,7 +11,7 @@
          "../acks.rkt"
          "local-member-names.rkt"
          "frame-icon.rkt"
-         "insulated-read-language.rkt"
+         drracket/insulated-read-language
          pict/snip pict
          mrlib/panel-wob)
 
